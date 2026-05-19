@@ -6,15 +6,15 @@ const puerto = 3000
 app.use(express.text())
 
 app.get("/", (req, res) => {
-  res.send("Bienvenida comunidad. Este es un servidor Express para comunicación digital responsable.")
+  res.send("¡Hola comunidad! Bienvenidos al espacio de comunicación y participación. Aqui construimos")
 })
 
 app.get("/campania", (req, res) => {
-  res.send("Campaña: comunicación clara, convivencia digital y participación ciudadana.")
+  res.send("Campaña: comunicación digital responsable,verifica siempre la información.")
 })
 
 app.get("/avisos", (req, res) => {
-  res.send("Avisos comunitarios: verificar información, cuidar el lenguaje y evitar rumores.")
+  res.send("Avisos comunitarios:Recuerda que todo lo que publicamos forma nuestra comunidad.")
 })
 
 app.post("/propuestas", (req, res) => {
@@ -23,11 +23,11 @@ app.post("/propuestas", (req, res) => {
   console.log("Propuesta recibida:")
   console.log(propuesta)
 
-  res.send("Propuesta recibida por la plataforma comunitaria: " + propuesta)
+  res.send("Tu propuesta ha sido recibida con exito .¡Gracias por participar y aportar ideas para mejorara: " + propuesta)
 })
 
 app.use((req, res) => {
-  res.status(404).send("Ruta no encontrada. Revisa la dirección solicitada.")
+  res.status(404).send("Ruta no encontrada. Revisa bien la dirección solicitada.")
 })
 
 app.listen(puerto, () => {
